@@ -150,7 +150,7 @@
             <div>
                 <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Ícone de celular e tempo">
                 <h2>4. O Vício em Telas e a Perda do Presente</h2>
-                <p class="artigo-autor">Por: Alexandra</p>
+                <p class="artigo-autor">Por: fernanda</p>
                 <p><strong>O Dilema:</strong> O design persuasivo (rolagem infinita, reprodução automática) é projetado para nos prender às telas, prejudicando o sono, o trabalho e as relações presenciais.</p>
                 <p><strong>Proposta de Solução:</strong> Criar "zonas livres de tecnologia" em casa (como na mesa de jantar e no quarto) e trocar momentos de tela por atividades físicas ou hobbies manuais.</p>
                 <button>❤️ <span>0</span></button>
@@ -163,7 +163,7 @@
     </main>
 
     <footer>
-        <p>© 2026 Dilemas Digitais | Desenvolvido por Alexandra</p>
+        <p>© 2026 Dilemas Digitais | Desenvolvido por:  fernanda</p>
     </footer>
 
     <script>
